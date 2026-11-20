@@ -6403,34 +6403,34 @@
 		(uuid "aa1858f2-3091-4cdd-a6b6-d901f8986299")
 	)
 	(junction
+		(at 284.48 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00cb239b-0b73-4e7c-9786-658f9621c36a")
+	)
+	(junction
 		(at 135.89 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "01feb15d-629a-4773-a02e-9b95a1f9793a")
 	)
 	(junction
-		(at 309.88 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "02faa300-9389-4ee6-ba6d-4bdf275c05e0")
-	)
-	(junction
-		(at 309.88 226.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "043d5113-10dc-43a5-ba81-5770c86538a7")
-	)
-	(junction
-		(at 297.18 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "092a8c1e-ba24-4803-844c-c8ac4b7ae7c2")
-	)
-	(junction
-		(at 297.18 30.48)
+		(at 259.08 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09b1902c-bb56-43ed-b7cd-72cfec35aeea")
+	)
+	(junction
+		(at 297.18 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a429fe3-5abb-46a2-8428-9c2bb599a117")
+	)
+	(junction
+		(at 284.48 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0bdc316a-f9a4-4d66-ba12-9ec07be11013")
 	)
 	(junction
 		(at 173.99 81.28)
@@ -6445,10 +6445,22 @@
 		(uuid "0dac51d8-d234-43c6-b040-66c23a0842f1")
 	)
 	(junction
-		(at 284.48 175.26)
+		(at 284.48 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1178ceff-34f8-4ebc-b54e-20512d64d9ae")
+		(uuid "12209839-bc84-4023-beec-2fc784fe8e09")
+	)
+	(junction
+		(at 208.28 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1251a0d9-3876-4bb5-9325-02a4b4934717")
+	)
+	(junction
+		(at 284.48 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13146de4-5604-4e62-aa5c-021ff1fe1516")
 	)
 	(junction
 		(at 161.29 29.21)
@@ -6457,16 +6469,28 @@
 		(uuid "1896bf63-12b5-4ed2-ac75-ceb0f5a7ff04")
 	)
 	(junction
+		(at 297.18 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1939d2ad-48aa-4072-a71f-4413b4eeddbe")
+	)
+	(junction
+		(at 284.48 233.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1947d2ff-b5f1-4df4-90a2-94ff1c470254")
+	)
+	(junction
 		(at 80.01 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1f4f8abb-cb50-4a99-8876-756082cf01c1")
 	)
 	(junction
-		(at 246.38 30.48)
+		(at 297.18 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1fc26a79-a230-487f-b349-48cdd3364b1c")
+		(uuid "205d7195-ea9e-440e-bd8e-673ed6c6f1bd")
 	)
 	(junction
 		(at 59.69 81.28)
@@ -6475,16 +6499,52 @@
 		(uuid "22109075-c0ed-45f7-80f5-8c2b4ae1cff0")
 	)
 	(junction
+		(at 297.18 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23e92e3e-5bda-4e90-ab8b-f06c85b4f502")
+	)
+	(junction
+		(at 297.18 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2abb3a6d-2d8b-45f1-bafa-0fdd4fab2590")
+	)
+	(junction
+		(at 284.48 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b29c186-956f-4a51-a486-357ec3d7c5d0")
+	)
+	(junction
+		(at 309.88 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2deafd62-ee52-45d3-9cba-1203042d7c21")
+	)
+	(junction
 		(at 64.77 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e7524b1-4cf8-419b-96f9-54eaf7ba890c")
 	)
 	(junction
+		(at 284.48 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fadfaa6-4819-4675-9f3e-4ca6e9a920f8")
+	)
+	(junction
 		(at 34.29 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30b4cc4d-7a53-4989-9f6a-782d2522cdeb")
+	)
+	(junction
+		(at 284.48 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31eb3172-feab-4982-a55b-86eb52c9ce46")
 	)
 	(junction
 		(at 123.19 81.28)
@@ -6499,28 +6559,16 @@
 		(uuid "3eb9c65a-c610-42d7-9fbb-936a791fe1a2")
 	)
 	(junction
-		(at 297.18 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40b42190-8bd7-4b57-a2e8-ff3938fa42e3")
-	)
-	(junction
 		(at 297.18 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "48e36a29-9eb0-491f-8997-91a1aafcfc3f")
+		(uuid "3f6671cf-e746-4b01-a559-174c2eb98a53")
 	)
 	(junction
-		(at 309.88 99.06)
+		(at 259.08 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4a0aa493-ae1b-4ba3-bb86-2a718c667dd0")
-	)
-	(junction
-		(at 297.18 226.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4a33a28d-e5ea-4a04-acb0-b89c273978c0")
+		(uuid "40b42190-8bd7-4b57-a2e8-ff3938fa42e3")
 	)
 	(junction
 		(at 173.99 29.21)
@@ -6529,22 +6577,16 @@
 		(uuid "4b7d67cb-08ea-4d2b-a363-ead6188571a5")
 	)
 	(junction
-		(at 233.68 22.86)
+		(at 271.78 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4dedf893-e557-4e3a-a25c-9f6e05065fa1")
+		(uuid "540f2c74-9aa9-4b19-a047-0b43a9c5cfa5")
 	)
 	(junction
-		(at 297.18 73.66)
+		(at 309.88 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4eaa3624-479b-4e65-8f14-c83ca256997e")
-	)
-	(junction
-		(at 208.28 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4edc6f67-105e-415c-a3bd-d08d6590961f")
+		(uuid "55070f1e-9652-4b88-8134-fcaae0c23bdb")
 	)
 	(junction
 		(at 186.69 29.21)
@@ -6553,28 +6595,58 @@
 		(uuid "56000efa-5515-415a-aaf0-9625bef593f3")
 	)
 	(junction
-		(at 297.18 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57a37aa2-0aa2-4f7d-93c3-bb3fd7ae7efb")
-	)
-	(junction
 		(at 148.59 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58ec919d-e7af-42d8-8a7b-e5fec827ff38")
 	)
 	(junction
-		(at 297.18 182.88)
+		(at 309.88 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "59287ae3-a40f-40e4-ae76-a9938caaa047")
+		(uuid "5d52fd3e-ecf6-4d96-bc26-952c0e6e86b4")
 	)
 	(junction
-		(at 284.48 81.28)
+		(at 309.88 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "710ec2c8-eae2-45f2-bcfe-c06a3b381eac")
+		(uuid "5dddc6f2-b57c-47e6-b80f-6cc4a21a760b")
+	)
+	(junction
+		(at 297.18 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5eb7e0c9-ed28-4051-b771-25bf866fd2c1")
+	)
+	(junction
+		(at 297.18 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "603c2d77-ae4c-4dae-9043-b85499d856ad")
+	)
+	(junction
+		(at 297.18 233.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66511e5d-3cc4-4a50-874f-b3244caef344")
+	)
+	(junction
+		(at 284.48 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e4a5edc-ee44-4489-9b12-63ae9b18a560")
+	)
+	(junction
+		(at 284.48 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e522d52-3a70-413a-bb9d-b2c3102d9f8a")
+	)
+	(junction
+		(at 297.18 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f5f9d78-c594-4e3f-b842-3b227b366796")
 	)
 	(junction
 		(at 97.79 54.61)
@@ -6583,16 +6655,28 @@
 		(uuid "71ebb2b7-6a14-468d-b01f-9fdfce9d86de")
 	)
 	(junction
-		(at 284.48 132.08)
+		(at 297.18 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "73f68124-33cf-4cc6-bc6d-ed3583540e96")
+		(uuid "74374fcb-a364-4906-b3df-a7d29a1c8e57")
+	)
+	(junction
+		(at 297.18 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75f82534-94a7-4263-96e0-21d99d5d8541")
 	)
 	(junction
 		(at 148.59 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77210c18-2777-4df9-a772-9d3c0808058a")
+	)
+	(junction
+		(at 309.88 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78e2aba6-b99d-4899-8f5c-0e57487a6924")
 	)
 	(junction
 		(at 46.99 81.28)
@@ -6607,34 +6691,16 @@
 		(uuid "7bfe879b-e56e-4f9a-8c8c-d35ccbf0ac7c")
 	)
 	(junction
+		(at 284.48 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ed9d824-dde7-4187-b677-f5ab5fc6ca92")
+	)
+	(junction
 		(at 309.88 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7d6688e4-1ad2-4f34-933e-ab995f5bbdf6")
-	)
-	(junction
-		(at 284.48 226.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7dcb5196-dba2-4a37-b298-e13db8156702")
-	)
-	(junction
-		(at 297.18 200.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "84842ffc-109c-40f8-8d31-4ba1cf155a9f")
-	)
-	(junction
-		(at 297.18 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87e70161-d67a-4c50-b0b5-93ec0e76c488")
-	)
-	(junction
-		(at 309.88 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "885f26b9-f774-4ad6-a09d-a4d8ee22e376")
+		(uuid "883af312-b159-4d1c-8a98-994ffefe2aee")
 	)
 	(junction
 		(at 135.89 29.21)
@@ -6643,52 +6709,40 @@
 		(uuid "88bfcf36-c3a8-46eb-9e91-f59c14bfd36e")
 	)
 	(junction
-		(at 284.48 182.88)
+		(at 271.78 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8eed9ffd-54a2-4f66-a464-dcfd857df0b8")
+		(uuid "8e924bd9-f098-4acb-8a51-fa1e0ae2db97")
 	)
 	(junction
-		(at 259.08 30.48)
+		(at 284.48 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9055d89e-d2e2-431d-a623-16f8564f9f7b")
+	)
+	(junction
+		(at 220.98 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "933e78b2-a720-4690-b497-17711cb90dc9")
 	)
 	(junction
-		(at 297.18 99.06)
+		(at 309.88 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "94cd3c36-c070-47e2-b67e-dd7ec2a7a868")
+		(uuid "98961c75-758e-4a7f-b06c-adce0339adc6")
 	)
 	(junction
-		(at 297.18 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "96491009-dd26-49a3-a596-8c7c21f46414")
-	)
-	(junction
-		(at 284.48 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9662302b-e952-45f8-a15d-06595bca4241")
-	)
-	(junction
-		(at 284.48 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "999cc265-239a-4572-ae19-e7b69569eb47")
-	)
-	(junction
-		(at 271.78 22.86)
+		(at 233.68 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a1bc1c3-176a-42cb-973a-b9411f110f9a")
 	)
 	(junction
-		(at 297.18 124.46)
+		(at 284.48 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9ead7f84-9a8f-49de-8e6c-e9f0d434c8ae")
+		(uuid "9f9e0c82-b37f-4e51-8fcf-5e2c01975541")
 	)
 	(junction
 		(at 186.69 81.28)
@@ -6697,25 +6751,25 @@
 		(uuid "a08dc9ae-9011-4d53-a834-f4aded5004ae")
 	)
 	(junction
+		(at 297.18 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a54ffbdc-e285-4c16-9a73-485cd7ad4bcb")
+	)
+	(junction
 		(at 97.79 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6014a8a-c446-42e2-8ddd-5dc6641e8c51")
 	)
 	(junction
-		(at 284.48 99.06)
+		(at 284.48 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a6b15c6f-0aa4-472b-bf11-d6e623179f62")
+		(uuid "ac379e38-2f5b-4480-9f09-48f3cf694c50")
 	)
 	(junction
-		(at 309.88 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aa8caa2b-a925-4026-8b60-2945bf7c8958")
-	)
-	(junction
-		(at 271.78 30.48)
+		(at 233.68 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac39b419-e534-462e-a0b5-9c064dc0606d")
@@ -6727,28 +6781,22 @@
 		(uuid "b4f0498f-57a7-466f-bc2a-42bb6bb9a572")
 	)
 	(junction
-		(at 284.48 233.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b79c06b5-63ea-4e46-a7c2-e706ab3ebc65")
-	)
-	(junction
-		(at 220.98 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b87a26e2-f97b-4073-b721-2b330d02ee3b")
-	)
-	(junction
 		(at 135.89 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8cc1e5f-ee72-419f-ab7f-d4b1a40a29bf")
 	)
 	(junction
-		(at 284.48 157.48)
+		(at 208.28 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bba415bf-31ef-4574-8150-05a35356662d")
+		(uuid "b9aec35e-5802-4133-a60c-06b33d7151ac")
+	)
+	(junction
+		(at 284.48 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba2efb14-7560-494c-b517-6bf31311dce0")
 	)
 	(junction
 		(at 80.01 81.28)
@@ -6757,37 +6805,25 @@
 		(uuid "bc6fe1ac-3373-424f-9a8c-42dda6fcd548")
 	)
 	(junction
-		(at 309.88 124.46)
+		(at 297.18 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bd53acc9-20e3-4deb-8bdf-464b1958679c")
+		(uuid "bde9c6b8-e94b-40e1-9983-ca519a063733")
 	)
 	(junction
-		(at 284.48 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be836bd6-011a-4bc4-9ef3-72880848ad64")
-	)
-	(junction
-		(at 259.08 22.86)
+		(at 220.98 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0e417fc-0046-4eab-9eda-50f5f096a075")
 	)
 	(junction
-		(at 297.18 149.86)
+		(at 297.18 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c15d3556-0741-488b-aef2-fa574febd60b")
+		(uuid "c6890aac-409d-4385-aa42-dfd8dc1f3b16")
 	)
 	(junction
-		(at 208.28 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c46f5a93-2d13-4f40-af78-cfa839aa6a53")
-	)
-	(junction
-		(at 284.48 22.86)
+		(at 246.38 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7129d87-0386-4568-a036-c926f358dbd2")
@@ -6799,34 +6835,10 @@
 		(uuid "d3a40b32-6184-4536-9aff-025ead8d2de8")
 	)
 	(junction
-		(at 309.88 73.66)
+		(at 309.88 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d541cb9e-a8b5-4dc1-bb70-19e1aa7d4bdc")
-	)
-	(junction
-		(at 297.18 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5b5f3dd-bd69-469f-a736-b498a0928326")
-	)
-	(junction
-		(at 297.18 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d762dd56-ef67-43c6-8ad6-1c37502ccc1e")
-	)
-	(junction
-		(at 297.18 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d8584e49-1171-4b6f-93b6-98b9dba5d2d9")
-	)
-	(junction
-		(at 233.68 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da209a58-421c-4cf1-81bc-24ba5238cf0d")
+		(uuid "d8872d46-a958-4300-8b7f-44a828d208fc")
 	)
 	(junction
 		(at 80.01 31.75)
@@ -6835,40 +6847,22 @@
 		(uuid "dfd5f074-80fb-4821-a437-c654839e6613")
 	)
 	(junction
-		(at 284.48 124.46)
+		(at 284.48 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e0047047-b2ea-4cab-b35b-3aec5ec7971d")
+		(uuid "e288cece-5ef4-4b48-8bb1-74085db65ab6")
 	)
 	(junction
-		(at 297.18 233.68)
+		(at 297.18 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e118822c-c482-42bf-afbd-3c69bec2e0d9")
+		(uuid "e5ff2aac-798b-4bc1-bf61-2dcd22cd75a4")
 	)
 	(junction
-		(at 284.48 106.68)
+		(at 297.18 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e588de65-dbcc-4443-af59-ce91e287e930")
-	)
-	(junction
-		(at 246.38 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6b6f15a-83dd-4e02-ad08-14200dc9073c")
-	)
-	(junction
-		(at 284.48 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e9de11ca-aba8-40cc-8046-be6e3648caaf")
-	)
-	(junction
-		(at 220.98 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec170eb6-aee2-4d75-b868-fdbea413ed36")
+		(uuid "eaa05736-3e7e-4704-ab3f-953a16b0dd68")
 	)
 	(junction
 		(at 21.59 29.21)
@@ -6883,10 +6877,16 @@
 		(uuid "f03fbb27-2a49-4f84-99e2-aae9f7d436e4")
 	)
 	(junction
-		(at 309.88 175.26)
+		(at 309.88 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f32df55d-2b77-433e-823d-2533278d31ca")
+		(uuid "f10a37d8-57d3-4233-b50f-944b1d49c1ad")
+	)
+	(junction
+		(at 297.18 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3fcaf0a-8193-41d6-8b7a-29211d0d2ab3")
 	)
 	(junction
 		(at 135.89 81.28)
@@ -6895,7 +6895,7 @@
 		(uuid "f71e57be-ceec-442d-9268-ec6f0b8cc515")
 	)
 	(junction
-		(at 284.48 30.48)
+		(at 246.38 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8be9bc8-344e-4155-b098-1ce08713b4e4")
@@ -6926,7 +6926,17 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 22.86) (xy 271.78 22.86)
+			(xy 284.48 22.86) (xy 297.18 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f4a469-58ce-444b-b742-b07ff1375fc5")
+	)
+	(wire
+		(pts
+			(xy 220.98 22.86) (xy 233.68 22.86)
 		)
 		(stroke
 			(width 0)
@@ -6946,7 +6956,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 22.86) (xy 297.18 22.86)
+			(xy 246.38 22.86) (xy 259.08 22.86)
 		)
 		(stroke
 			(width 0)
@@ -6956,7 +6966,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 81.28) (xy 309.88 81.28)
+			(xy 284.48 81.28) (xy 297.18 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6966,7 +6976,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 30.48) (xy 259.08 30.48)
+			(xy 208.28 30.48) (xy 220.98 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6996,6 +7006,26 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 22.86) (xy 322.58 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17895db8-c357-4990-85fc-db05783fa540")
+	)
+	(wire
+		(pts
+			(xy 309.88 149.86) (xy 322.58 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18babf04-2cd5-4f1a-ad94-6d18aa861d81")
+	)
+	(wire
+		(pts
 			(xy 59.69 81.28) (xy 80.01 81.28)
 		)
 		(stroke
@@ -7022,81 +7052,11 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1b2b9ea5-2c65-46aa-b9cb-583af8ef2248")
-	)
-	(wire
-		(pts
-			(xy 233.68 30.48) (xy 246.38 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20d94b3b-6398-4aa8-8f15-f9fd01ffe57e")
-	)
-	(wire
-		(pts
-			(xy 208.28 22.86) (xy 220.98 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21ff9585-6362-4688-b662-0929db848055")
-	)
-	(wire
-		(pts
-			(xy 309.88 226.06) (xy 322.58 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "240d90ae-497e-4431-8db9-755e0f4d18ae")
-	)
-	(wire
-		(pts
-			(xy 297.18 149.86) (xy 309.88 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
 		(uuid "29b6aeb3-b446-483b-a10a-d4ccc50d53d0")
 	)
 	(wire
 		(pts
-			(xy 309.88 73.66) (xy 322.58 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29c0eb28-88f6-46b9-bdc2-de1faba0a2bc")
-	)
-	(wire
-		(pts
-			(xy 284.48 73.66) (xy 297.18 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c2c41b9-5d02-4e88-9696-e01c587e7541")
-	)
-	(wire
-		(pts
-			(xy 284.48 233.68) (xy 297.18 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fceebda-bd4f-462c-b392-5033c431fd90")
-	)
-	(wire
-		(pts
-			(xy 271.78 22.86) (xy 284.48 22.86)
+			(xy 233.68 22.86) (xy 246.38 22.86)
 		)
 		(stroke
 			(width 0)
@@ -7116,6 +7076,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 73.66) (xy 309.88 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33a81773-4668-4980-a8fc-537b9337b5c2")
+	)
+	(wire
+		(pts
 			(xy 148.59 29.21) (xy 161.29 29.21)
 		)
 		(stroke
@@ -7126,23 +7096,13 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 175.26) (xy 297.18 175.26)
+			(xy 297.18 22.86) (xy 309.88 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "382701d1-cc54-4679-b1e8-cbdd88890639")
-	)
-	(wire
-		(pts
-			(xy 284.48 48.26) (xy 297.18 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3947e8c9-f59c-4daa-bb5e-3c27fe2a3e41")
+		(uuid "37163dc1-434d-4d59-bbed-23bafc17ad1c")
 	)
 	(wire
 		(pts
@@ -7166,7 +7126,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 124.46) (xy 309.88 124.46)
+			(xy 284.48 124.46) (xy 297.18 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7206,16 +7166,6 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 200.66) (xy 309.88 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48cd9740-ba6d-45f4-a804-9d4c2346670b")
-	)
-	(wire
-		(pts
 			(xy 96.52 54.61) (xy 97.79 54.61)
 		)
 		(stroke
@@ -7223,6 +7173,16 @@
 			(type default)
 		)
 		(uuid "48d0d7da-27db-4896-b398-ee44aa43b1c8")
+	)
+	(wire
+		(pts
+			(xy 297.18 226.06) (xy 309.88 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49aa04f2-1a13-4df5-8282-c6abcef6670e")
 	)
 	(wire
 		(pts
@@ -7236,13 +7196,13 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 30.48) (xy 233.68 30.48)
+			(xy 297.18 106.68) (xy 309.88 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f079114-3ca6-4d22-85b9-7de7ca7e16e5")
+		(uuid "4e106e13-4582-4f16-8a1d-9c1c8da5ab7b")
 	)
 	(wire
 		(pts
@@ -7266,6 +7226,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 124.46) (xy 309.88 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "566f0847-7ca8-4f97-ba84-35119909ce47")
+	)
+	(wire
+		(pts
 			(xy 17.78 146.05) (xy 29.21 146.05)
 		)
 		(stroke
@@ -7286,16 +7256,6 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 106.68) (xy 297.18 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b5a7b49-94f2-4d73-b254-53db22798bbc")
-	)
-	(wire
-		(pts
 			(xy 115.57 96.52) (xy 135.89 96.52)
 		)
 		(stroke
@@ -7306,13 +7266,13 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 22.86) (xy 233.68 22.86)
+			(xy 297.18 182.88) (xy 309.88 182.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5fd946eb-6554-4299-b574-b21e331ed731")
+		(uuid "60755f21-a125-48cf-9fc5-70e5aa90b733")
 	)
 	(wire
 		(pts
@@ -7323,6 +7283,16 @@
 			(type default)
 		)
 		(uuid "60f271f0-1660-447b-a346-562662823695")
+	)
+	(wire
+		(pts
+			(xy 309.88 200.66) (xy 322.58 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6342d21d-66b1-48eb-87d0-718333e31087")
 	)
 	(wire
 		(pts
@@ -7346,33 +7316,13 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 81.28) (xy 297.18 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66060f72-a658-4259-930f-988f922b90a8")
-	)
-	(wire
-		(pts
-			(xy 259.08 30.48) (xy 271.78 30.48)
+			(xy 220.98 30.48) (xy 233.68 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "66b4f514-7eaa-4610-adaf-72cfdd822bb2")
-	)
-	(wire
-		(pts
-			(xy 233.68 22.86) (xy 246.38 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69394c2b-05cf-432b-92cc-a1263da331f8")
 	)
 	(wire
 		(pts
@@ -7396,23 +7346,33 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 99.06) (xy 322.58 99.06)
+			(xy 297.18 175.26) (xy 309.88 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d704360-f9ae-49aa-9325-2cb433f7df3b")
+		(uuid "7092fd1a-1de0-4f23-bbac-8af41a53795f")
 	)
 	(wire
 		(pts
-			(xy 284.48 30.48) (xy 297.18 30.48)
+			(xy 246.38 30.48) (xy 259.08 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "711a91e2-bf1d-4d06-a0e2-a1c48326a0c6")
+	)
+	(wire
+		(pts
+			(xy 309.88 73.66) (xy 322.58 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7683a75a-5070-4f0e-bc2c-e26134b663da")
 	)
 	(wire
 		(pts
@@ -7426,13 +7386,33 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 200.66) (xy 322.58 200.66)
+			(xy 271.78 30.48) (xy 284.48 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78cb0636-b910-4b47-90f6-28e2080c35a6")
+	)
+	(wire
+		(pts
+			(xy 297.18 200.66) (xy 309.88 200.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "79f633b7-e4fb-47ab-8d9d-85b8db2485e5")
+	)
+	(wire
+		(pts
+			(xy 297.18 233.68) (xy 309.88 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b8a41ca-6904-482a-93ef-dcb92337e839")
 	)
 	(wire
 		(pts
@@ -7466,7 +7446,17 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 99.06) (xy 309.88 99.06)
+			(xy 284.48 30.48) (xy 297.18 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87a58087-0e0f-4f61-8379-5af6eb5292bb")
+	)
+	(wire
+		(pts
+			(xy 284.48 99.06) (xy 297.18 99.06)
 		)
 		(stroke
 			(width 0)
@@ -7483,6 +7473,16 @@
 			(type default)
 		)
 		(uuid "8b0b8045-2b43-4815-9a1e-cb91d978abf0")
+	)
+	(wire
+		(pts
+			(xy 297.18 81.28) (xy 309.88 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b2fd3e7-ab2b-436b-9377-399e7b1162c6")
 	)
 	(wire
 		(pts
@@ -7516,16 +7516,6 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 124.46) (xy 322.58 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91c1c83f-a012-442c-8341-df154b0b8a8b")
-	)
-	(wire
-		(pts
 			(xy 123.19 36.83) (xy 115.57 36.83)
 		)
 		(stroke
@@ -7536,23 +7526,13 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 99.06) (xy 297.18 99.06)
+			(xy 297.18 30.48) (xy 309.88 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "95ec4da7-b22c-42dc-ae2b-afcde2baaeb5")
-	)
-	(wire
-		(pts
-			(xy 297.18 226.06) (xy 309.88 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "970b6487-186c-4abd-bb9f-dfc3d0d2d2f6")
+		(uuid "963a83f9-a43a-4044-a6e4-5047655916f2")
 	)
 	(wire
 		(pts
@@ -7562,17 +7542,17 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "971a39a9-7a70-4afe-84e1-db2be66da399")
+		(uuid "970b6487-186c-4abd-bb9f-dfc3d0d2d2f6")
 	)
 	(wire
 		(pts
-			(xy 284.48 157.48) (xy 297.18 157.48)
+			(xy 309.88 226.06) (xy 322.58 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a59c21e-ed45-4f18-bc76-c31cc1d4c350")
+		(uuid "98e22e72-ee57-4357-ab51-bcc579687099")
 	)
 	(wire
 		(pts
@@ -7596,6 +7576,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 55.88) (xy 309.88 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6ab19fe-f33b-406d-a161-01f44178850d")
+	)
+	(wire
+		(pts
 			(xy 80.01 29.21) (xy 80.01 31.75)
 		)
 		(stroke
@@ -7603,26 +7593,6 @@
 			(type default)
 		)
 		(uuid "ac0c5a4d-a36a-4952-a9d7-c054dda384a3")
-	)
-	(wire
-		(pts
-			(xy 284.48 182.88) (xy 297.18 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b10191a3-9c7c-4aff-a3c1-c1a7822baf57")
-	)
-	(wire
-		(pts
-			(xy 284.48 124.46) (xy 297.18 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b267ea50-b80f-41ea-aab7-9bc351e4224f")
 	)
 	(wire
 		(pts
@@ -7666,7 +7636,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 55.88) (xy 309.88 55.88)
+			(xy 284.48 55.88) (xy 297.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -7696,16 +7666,6 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 226.06) (xy 284.48 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc70e612-4a68-4045-9554-f290edf57edd")
-	)
-	(wire
-		(pts
 			(xy 115.57 36.83) (xy 115.57 34.29)
 		)
 		(stroke
@@ -7716,13 +7676,33 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 106.68) (xy 309.88 106.68)
+			(xy 284.48 106.68) (xy 297.18 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bf98087b-6115-43f1-9094-badaf4e9ab0f")
+	)
+	(wire
+		(pts
+			(xy 309.88 48.26) (xy 322.58 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0f6b237-12b6-47e7-81b0-9b024a66ae0a")
+	)
+	(wire
+		(pts
+			(xy 271.78 22.86) (xy 284.48 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c19fb6a7-c137-4970-b79d-0bdc970a82e1")
 	)
 	(wire
 		(pts
@@ -7746,7 +7726,27 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 233.68) (xy 309.88 233.68)
+			(xy 275.59 226.06) (xy 284.48 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6c5d228-0b3c-4787-b799-edc676ce5c51")
+	)
+	(wire
+		(pts
+			(xy 297.18 149.86) (xy 309.88 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c77e12c0-8671-46bd-b3ba-878ad3a37c06")
+	)
+	(wire
+		(pts
+			(xy 284.48 233.68) (xy 297.18 233.68)
 		)
 		(stroke
 			(width 0)
@@ -7756,7 +7756,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 22.86) (xy 309.88 22.86)
+			(xy 259.08 22.86) (xy 271.78 22.86)
 		)
 		(stroke
 			(width 0)
@@ -7766,7 +7766,17 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 48.26) (xy 309.88 48.26)
+			(xy 297.18 99.06) (xy 309.88 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0b2d8c4-016f-4353-9b96-d381ebcc85c3")
+	)
+	(wire
+		(pts
+			(xy 284.48 48.26) (xy 297.18 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7776,37 +7786,17 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 55.88) (xy 297.18 55.88)
+			(xy 309.88 99.06) (xy 322.58 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d1358e4d-0a78-48fb-8b20-de26ca825122")
+		(uuid "d0ec69d0-d1c1-49dd-9bc9-c9facdde6ec3")
 	)
 	(wire
 		(pts
-			(xy 284.48 132.08) (xy 297.18 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d19eb674-67bb-4039-80aa-b8c14a029a43")
-	)
-	(wire
-		(pts
-			(xy 309.88 149.86) (xy 322.58 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d36b2459-0f69-4fd7-97e4-0e1f908834df")
-	)
-	(wire
-		(pts
-			(xy 297.18 182.88) (xy 309.88 182.88)
+			(xy 284.48 182.88) (xy 297.18 182.88)
 		)
 		(stroke
 			(width 0)
@@ -7816,7 +7806,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 30.48) (xy 309.88 30.48)
+			(xy 259.08 30.48) (xy 271.78 30.48)
 		)
 		(stroke
 			(width 0)
@@ -7836,7 +7826,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 157.48) (xy 309.88 157.48)
+			(xy 284.48 157.48) (xy 297.18 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7846,27 +7836,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 175.26) (xy 322.58 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e057ea5c-a0ad-44d8-ba00-a6f85dc712d9")
-	)
-	(wire
-		(pts
-			(xy 309.88 48.26) (xy 322.58 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0d973ce-ccee-463f-ac18-ba8ebdfa30c1")
-	)
-	(wire
-		(pts
-			(xy 271.78 30.48) (xy 284.48 30.48)
+			(xy 233.68 30.48) (xy 246.38 30.48)
 		)
 		(stroke
 			(width 0)
@@ -7876,7 +7846,27 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 73.66) (xy 309.88 73.66)
+			(xy 309.88 124.46) (xy 322.58 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e44af2bc-ff3c-4c17-a634-dd2282838a8a")
+	)
+	(wire
+		(pts
+			(xy 297.18 132.08) (xy 309.88 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5119fd6-cbcd-4382-a6de-d63a63dc7670")
+	)
+	(wire
+		(pts
+			(xy 284.48 73.66) (xy 297.18 73.66)
 		)
 		(stroke
 			(width 0)
@@ -7896,7 +7886,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 132.08) (xy 309.88 132.08)
+			(xy 284.48 132.08) (xy 297.18 132.08)
 		)
 		(stroke
 			(width 0)
@@ -7906,23 +7896,13 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 22.86) (xy 322.58 22.86)
+			(xy 309.88 175.26) (xy 322.58 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ebe67d7c-f36c-4d88-92c3-6ec0c2a3e960")
-	)
-	(wire
-		(pts
-			(xy 208.28 30.48) (xy 220.98 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed54971f-f329-46c6-939b-ee812124b418")
+		(uuid "ece539fc-83aa-410e-88a1-2d27ff8351c1")
 	)
 	(wire
 		(pts
@@ -7936,13 +7916,33 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 175.26) (xy 309.88 175.26)
+			(xy 284.48 175.26) (xy 297.18 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ef708cb2-9547-4bbc-a0d6-c41b4157c77e")
+	)
+	(wire
+		(pts
+			(xy 297.18 157.48) (xy 309.88 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb3cb90-a567-4e1b-a386-098081a1f094")
+	)
+	(wire
+		(pts
+			(xy 297.18 48.26) (xy 309.88 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f38c1647-c084-4283-8993-78e8832014f2")
 	)
 	(wire
 		(pts
@@ -7966,7 +7966,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 22.86) (xy 259.08 22.86)
+			(xy 208.28 22.86) (xy 220.98 22.86)
 		)
 		(stroke
 			(width 0)
@@ -8166,6 +8166,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 284.48 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00c162e1-eebb-41dc-a256-d2bf8346cb01")
+		(property "Reference" "C124"
+			(at 288.29 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 288.29 27.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 285.4452 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 284.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2508793b-f841-4ab1-a40d-1b06523a8316")
+		)
+		(pin "2"
+			(uuid "b065d7ec-1572-48fb-b9bb-457013ccd448")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 34.29 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -8176,7 +8258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02480191-1e48-407c-8f76-f1dd50aaf77c")
-		(property "Reference" "C135"
+		(property "Reference" "C144"
 			(at 38.1 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8240,7 +8322,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C135")
+					(reference "C144")
 					(unit 1)
 				)
 			)
@@ -8258,7 +8340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02c9adff-69f0-46d6-867b-fccb125670e4")
-		(property "Reference" "C136"
+		(property "Reference" "C145"
 			(at 50.8 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8280,7 +8362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 47.9552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8291,7 +8373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B475KAFNNNE_Spec.pdf"
 			(at 46.99 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8313,6 +8395,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE"
+			(at 46.99 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5c7e174-64c5-4be9-b1d6-ce3bfcd2e318")
 		)
@@ -8322,7 +8415,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C136")
+					(reference "C145")
 					(unit 1)
 				)
 			)
@@ -8340,7 +8433,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "041df33e-c93c-4733-9514-d4b73824fe2d")
-		(property "Reference" "R82"
+		(property "Reference" "R84"
 			(at 138.43 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8404,7 +8497,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "R82")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -8412,7 +8505,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 26.67 0)
+		(at 271.78 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8422,8 +8515,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "079d033d-8de8-42f5-8434-7ab02e9b0e62")
-		(property "Reference" "C117"
-			(at 313.69 25.3999 0)
+		(property "Reference" "C123"
+			(at 275.59 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8434,7 +8527,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 27.9399 0)
+			(at 275.59 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8445,7 +8538,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 30.48 0)
+			(at 272.7452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8456,7 +8549,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 26.67 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8467,7 +8560,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 26.67 0)
+			(at 271.78 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8486,7 +8579,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C117")
+					(reference "C123")
 					(unit 1)
 				)
 			)
@@ -9443,7 +9536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a7f8d3c-6fbc-4126-ae81-4d031162e174")
-		(property "Reference" "#PWR0221"
+		(property "Reference" "#PWR0220"
 			(at 92.71 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -9503,7 +9596,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0221")
+					(reference "#PWR0220")
 					(unit 1)
 				)
 			)
@@ -9511,7 +9604,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 102.87 0)
+		(at 284.48 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9521,8 +9614,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ae099b7-ce61-4dd6-9d1c-92cbfa7baa54")
-		(property "Reference" "C145"
-			(at 300.99 101.5999 0)
+		(property "Reference" "C153"
+			(at 288.29 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9533,7 +9626,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 104.1399 0)
+			(at 288.29 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9544,7 +9637,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 106.68 0)
+			(at 285.4452 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9555,7 +9648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 102.87 0)
+			(at 284.48 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9566,7 +9659,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 102.87 0)
+			(at 284.48 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9585,7 +9678,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C145")
+					(reference "C153")
 					(unit 1)
 				)
 			)
@@ -9603,7 +9696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0de1e25c-fc61-43b0-a201-beeae8f2b003")
-		(property "Reference" "#PWR0228"
+		(property "Reference" "#PWR0227"
 			(at 297.18 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -9663,7 +9756,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0228")
+					(reference "#PWR0227")
 					(unit 1)
 				)
 			)
@@ -9681,7 +9774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e3a919e-af1b-48f6-81a3-048fbad1bbcc")
-		(property "Reference" "#PWR0225"
+		(property "Reference" "#PWR0224"
 			(at 64.77 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -9741,7 +9834,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0225")
+					(reference "#PWR0224")
 					(unit 1)
 				)
 			)
@@ -9759,7 +9852,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0fb720ea-dbaf-42a6-b387-90c2d4dece9f")
-		(property "Reference" "C142"
+		(property "Reference" "C151"
 			(at 190.5 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9781,7 +9874,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 187.6552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9792,7 +9885,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR60J226ME39-01A.pdf"
 			(at 186.69 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9814,6 +9907,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR60J226ME39L"
+			(at 186.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "144c9d79-aca3-4e75-80c5-93d6baf74c64")
 		)
@@ -9823,7 +9927,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C142")
+					(reference "C151")
 					(unit 1)
 				)
 			)
@@ -9840,7 +9944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11080624-e837-4cb9-bfcd-213b3e43aba4")
-		(property "Reference" "C127"
+		(property "Reference" "C136"
 			(at 76.2 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9904,7 +10008,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C127")
+					(reference "C136")
 					(unit 1)
 				)
 			)
@@ -9912,7 +10016,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 284.48 229.87 0)
+		(at 297.18 204.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9921,9 +10025,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "12f63cfa-40c1-4b09-aed3-0adbe3a92906")
-		(property "Reference" "C158"
-			(at 288.29 228.5999 0)
+		(uuid "1b20ee46-2046-40cd-8354-bcbde0a514a9")
+		(property "Reference" "C165"
+			(at 300.99 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9933,8 +10037,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10µ"
-			(at 288.29 231.1399 0)
+		(property "Value" "100n"
+			(at 300.99 205.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9944,8 +10048,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 233.68 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 298.1452 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,7 +10060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 229.87 0)
+			(at 297.18 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9967,7 +10071,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 284.48 229.87 0)
+			(at 297.18 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9978,179 +10082,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "208f5557-12c3-4eee-a7a7-911a279ad26c")
+			(uuid "2743505e-a827-4dc3-aeb1-7f3c2d01041c")
 		)
 		(pin "2"
-			(uuid "6a70c5f9-4d52-4fbf-a8a4-1dc970ed8ecd")
+			(uuid "0876138e-6ab5-41ce-9569-74e6764d3111")
 		)
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 284.48 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "14224f87-0d21-4890-a0af-f84d6faa0cde")
-		(property "Reference" "C147"
-			(at 288.29 126.9999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 288.29 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 284.48 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1030072-4300-412a-961d-fbcb583a55ae")
-		)
-		(pin "2"
-			(uuid "95236d62-2322-4eda-91e9-ad156350cdcb")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C147")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 220.98 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16fdd6a1-115f-4292-b1d6-9c2078b13502")
-		(property "Reference" "C110"
-			(at 224.79 25.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 224.79 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 221.9452 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 220.98 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08dacb34-0a06-46f0-bd25-c0b99dd391a3")
-		)
-		(pin "2"
-			(uuid "cd5668d0-6592-4bba-b716-4d390fe33a74")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C110")
+					(reference "C165")
 					(unit 1)
 				)
 			)
@@ -10168,7 +10108,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b58517d-3b58-4b65-8c6f-432a15d2983a")
-		(property "Reference" "C125"
+		(property "Reference" "C134"
 			(at 177.8 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10190,7 +10130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 174.9552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10201,7 +10141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
 			(at 173.99 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10223,6 +10163,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR61A226ME51L"
+			(at 173.99 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cbbd31fe-ef08-4f13-83ee-ae1d8010c471")
 		)
@@ -10232,7 +10183,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C125")
+					(reference "C134")
 					(unit 1)
 				)
 			)
@@ -10250,7 +10201,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c182f15-79aa-48b7-b9b4-e22d38f3eb97")
-		(property "Reference" "#PWR0189"
+		(property "Reference" "#PWR0188"
 			(at 21.59 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10310,7 +10261,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0189")
+					(reference "#PWR0188")
 					(unit 1)
 				)
 			)
@@ -10328,7 +10279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e018fbb-a766-4b48-9cf3-cb976710b6f7")
-		(property "Reference" "#PWR0215"
+		(property "Reference" "#PWR0214"
 			(at 72.39 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10388,7 +10339,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0215")
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -10396,7 +10347,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 77.47 0)
+		(at 297.18 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10406,8 +10357,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e272d5a-e5b3-41a8-85d9-5ad73cefea30")
-		(property "Reference" "C133"
-			(at 313.69 76.1999 0)
+		(property "Reference" "C141"
+			(at 300.99 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10418,7 +10369,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 78.7399 0)
+			(at 300.99 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10429,7 +10380,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 81.28 0)
+			(at 298.1452 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10440,7 +10391,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 77.47 0)
+			(at 297.18 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,7 +10402,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 77.47 0)
+			(at 297.18 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10470,7 +10421,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C133")
+					(reference "C141")
 					(unit 1)
 				)
 			)
@@ -10478,7 +10429,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 153.67 0)
+		(at 297.18 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10488,8 +10439,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21a6bf41-a4fc-4023-8c40-54ca8699b997")
-		(property "Reference" "C152"
-			(at 313.69 152.3999 0)
+		(property "Reference" "C160"
+			(at 300.99 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10500,7 +10451,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 154.9399 0)
+			(at 300.99 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10511,7 +10462,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 157.48 0)
+			(at 298.1452 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10522,7 +10473,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 153.67 0)
+			(at 297.18 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10533,7 +10484,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 153.67 0)
+			(at 297.18 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10552,7 +10503,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C152")
+					(reference "C160")
 					(unit 1)
 				)
 			)
@@ -10570,7 +10521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22e12a89-d4e3-4e3e-8d4f-03b952bf2024")
-		(property "Reference" "#PWR0199"
+		(property "Reference" "#PWR0198"
 			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10630,7 +10581,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0199")
+					(reference "#PWR0198")
 					(unit 1)
 				)
 			)
@@ -10648,7 +10599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2330ab21-45ed-4b6b-b4e6-c84d944d9a43")
-		(property "Reference" "R79"
+		(property "Reference" "R81"
 			(at 138.43 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10712,7 +10663,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "R79")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -10730,7 +10681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25cf9e6d-1ceb-43e9-87fd-9d73debca292")
-		(property "Reference" "#PWR0216"
+		(property "Reference" "#PWR0215"
 			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -10790,7 +10741,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0216")
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -10798,7 +10749,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 284.48 179.07 0)
+		(at 297.18 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10807,9 +10758,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2e696a68-5834-4316-8528-47dfa36932fa")
-		(property "Reference" "C153"
-			(at 288.29 177.7999 0)
+		(uuid "277cf2ce-535a-42f4-90bc-110e69ce625c")
+		(property "Reference" "C125"
+			(at 300.99 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10820,7 +10771,7 @@
 			)
 		)
 		(property "Value" "10µ"
-			(at 288.29 180.3399 0)
+			(at 300.99 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10831,7 +10782,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 182.88 0)
+			(at 298.1452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10842,7 +10793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 179.07 0)
+			(at 297.18 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,7 +10804,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 284.48 179.07 0)
+			(at 297.18 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10864,15 +10815,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b0bfc00-0fc1-4caa-97c2-cda52ba81d4c")
+			(uuid "513c91b8-fb89-4e09-94eb-9ae39be8dd9d")
 		)
 		(pin "2"
-			(uuid "85c63754-2e24-4b06-bffc-3e46296cd3df")
+			(uuid "1df27e72-e08f-439c-b9f5-9a76c0ec9f54")
 		)
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C153")
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -11002,7 +10953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fd8571a-cf71-4b9e-a303-8150b50b2856")
-		(property "Reference" "C139"
+		(property "Reference" "C148"
 			(at 152.4 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11024,7 +10975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 149.5552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11035,7 +10986,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR60J226ME39-01A.pdf"
 			(at 148.59 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11057,6 +11008,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR60J226ME39L"
+			(at 148.59 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0e3e77d4-d902-445a-9006-0e52f2e7bd05")
 		)
@@ -11066,7 +11028,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C139")
+					(reference "C148")
 					(unit 1)
 				)
 			)
@@ -11084,7 +11046,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3001c800-df99-4266-a22f-5ded7b631834")
-		(property "Reference" "C121"
+		(property "Reference" "C130"
 			(at 63.5 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11106,7 +11068,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.6552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11117,7 +11079,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B475KAFNNNE_Spec.pdf"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11129,6 +11091,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 59.69 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B475KAFNNNE"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11148,7 +11121,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C121")
+					(reference "C130")
 					(unit 1)
 				)
 			)
@@ -11156,7 +11129,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 259.08 26.67 0)
+		(at 220.98 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11166,8 +11139,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3069d8da-ca77-4dd4-9322-792944813573")
-		(property "Reference" "C113"
-			(at 262.89 25.3999 0)
+		(property "Reference" "C119"
+			(at 224.79 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11178,7 +11151,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 262.89 27.9399 0)
+			(at 224.79 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11189,7 +11162,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 260.0452 30.48 0)
+			(at 221.9452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11200,7 +11173,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 26.67 0)
+			(at 220.98 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11211,7 +11184,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 259.08 26.67 0)
+			(at 220.98 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11230,7 +11203,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C113")
+					(reference "C119")
 					(unit 1)
 				)
 			)
@@ -11238,7 +11211,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 229.87 0)
+		(at 297.18 229.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11248,8 +11221,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32778bf1-ecc3-4321-bfb5-b9d1eb11d98b")
-		(property "Reference" "C160"
-			(at 313.69 228.5999 0)
+		(property "Reference" "C168"
+			(at 300.99 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11260,7 +11233,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 231.1399 0)
+			(at 300.99 231.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11271,7 +11244,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 233.68 0)
+			(at 298.1452 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11282,7 +11255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 229.87 0)
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11293,7 +11266,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 229.87 0)
+			(at 297.18 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11312,7 +11285,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C160")
+					(reference "C168")
 					(unit 1)
 				)
 			)
@@ -11330,7 +11303,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3376bb52-50a3-4701-8069-56614ba644e0")
-		(property "Reference" "C134"
+		(property "Reference" "C143"
 			(at 25.4 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11394,7 +11367,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C134")
+					(reference "C143")
 					(unit 1)
 				)
 			)
@@ -11411,7 +11384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33f46ef0-a715-4c8d-bd72-3c2e411685d4")
-		(property "Reference" "#FLG020"
+		(property "Reference" "#FLG022"
 			(at 309.88 224.155 0)
 			(hide yes)
 			(show_name no)
@@ -11472,7 +11445,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#FLG020")
+					(reference "#FLG022")
 					(unit 1)
 				)
 			)
@@ -11490,7 +11463,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35817574-682f-4153-94f6-72c265362b62")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0204"
 			(at 284.48 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -11551,7 +11524,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0205")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -11569,7 +11542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35d0c113-7a3c-46cb-b790-80afa49d8ec3")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR0211"
 			(at 173.99 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -11629,7 +11602,89 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0212")
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 309.88 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "361d381c-b861-4d65-b0e6-2e586572b804")
+		(property "Reference" "C166"
+			(at 313.69 203.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 313.69 205.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b80702f3-2418-41e2-ba65-7fa33dd57acc")
+		)
+		(pin "2"
+			(uuid "38768919-c7e8-419c-a05b-676ee045c7b1")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C166")
 					(unit 1)
 				)
 			)
@@ -11647,7 +11702,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36fd682a-bd77-45c9-9ba9-7f87d02544ad")
-		(property "Reference" "C120"
+		(property "Reference" "C129"
 			(at 50.8 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11669,7 +11724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 47.9552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11680,7 +11735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B475KAFNNNE_Spec.pdf"
 			(at 46.99 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11702,6 +11757,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE"
+			(at 46.99 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "df140d11-0749-4d9b-bdc2-2d5585058e8b")
 		)
@@ -11711,7 +11777,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C120")
+					(reference "C129")
 					(unit 1)
 				)
 			)
@@ -11729,7 +11795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37c130f2-88c5-4d76-8240-d6c7bb919bfd")
-		(property "Reference" "#PWR0193"
+		(property "Reference" "#PWR0192"
 			(at 148.59 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11789,7 +11855,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0193")
+					(reference "#PWR0192")
 					(unit 1)
 				)
 			)
@@ -11807,7 +11873,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e124408-ddf6-4e0d-a782-c5594ea77541")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR0212"
 			(at 186.69 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -11867,7 +11933,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0213")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -11875,7 +11941,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 77.47 0)
+		(at 284.48 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11885,8 +11951,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e44c614-cbe8-4f2c-bc25-691b2fc6882d")
-		(property "Reference" "C132"
-			(at 300.99 76.1999 0)
+		(property "Reference" "C140"
+			(at 288.29 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11897,7 +11963,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 78.7399 0)
+			(at 288.29 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11908,7 +11974,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 81.28 0)
+			(at 285.4452 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11919,7 +11985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 77.47 0)
+			(at 284.48 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11930,7 +11996,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 77.47 0)
+			(at 284.48 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11949,7 +12015,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C132")
+					(reference "C140")
 					(unit 1)
 				)
 			)
@@ -11967,7 +12033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40bd36b7-678c-4593-8b89-a4f6e9b8f1c4")
-		(property "Reference" "C126"
+		(property "Reference" "C135"
 			(at 190.5 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11989,7 +12055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 187.6552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12000,7 +12066,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
 			(at 186.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12022,6 +12088,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR61A226ME51L"
+			(at 186.69 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92e0652c-68c9-490a-93b3-64561306fd2e")
 		)
@@ -12031,7 +12108,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C126")
+					(reference "C135")
 					(unit 1)
 				)
 			)
@@ -12049,7 +12126,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42481201-b214-4896-a0f8-2d6691b0ce81")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR0193"
 			(at 161.29 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12109,7 +12186,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0194")
+					(reference "#PWR0193")
 					(unit 1)
 				)
 			)
@@ -12127,7 +12204,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4298e76f-f822-4ab3-8ab8-2c9d8a027328")
-		(property "Reference" "#PWR0220"
+		(property "Reference" "#PWR0219"
 			(at 80.01 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12187,7 +12264,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0220")
+					(reference "#PWR0219")
 					(unit 1)
 				)
 			)
@@ -12205,7 +12282,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44e67ff8-10c3-42bb-a2e2-428d4e6962cd")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0205"
 			(at 21.59 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12265,7 +12342,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0206")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -12283,7 +12360,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "464c163a-0ad9-4f18-b17a-09f6e7d56c39")
-		(property "Reference" "#PWR0229"
+		(property "Reference" "#PWR0228"
 			(at 297.18 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -12344,7 +12421,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0229")
+					(reference "#PWR0228")
 					(unit 1)
 				)
 			)
@@ -12362,7 +12439,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a36daee-8f31-4688-a39a-3725cce499f3")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0206"
 			(at 34.29 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12422,7 +12499,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0207")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -12430,7 +12507,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 179.07 0)
+		(at 297.18 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12440,8 +12517,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4edc121d-72e8-41be-a76d-9dd4a361d72b")
-		(property "Reference" "C155"
-			(at 313.69 177.7999 0)
+		(property "Reference" "C163"
+			(at 300.99 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12452,7 +12529,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 180.3399 0)
+			(at 300.99 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12463,7 +12540,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 182.88 0)
+			(at 298.1452 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12474,7 +12551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 179.07 0)
+			(at 297.18 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12485,7 +12562,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 179.07 0)
+			(at 297.18 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12504,7 +12581,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C155")
+					(reference "C163")
 					(unit 1)
 				)
 			)
@@ -12522,7 +12599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f15c02c-a13a-4ac9-b2e9-7d6125f6907f")
-		(property "Reference" "C138"
+		(property "Reference" "C147"
 			(at 127 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12586,89 +12663,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C138")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 233.68 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "51a0e210-1579-46c3-9d90-0115bad0631d")
-		(property "Reference" "C111"
-			(at 237.49 25.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 237.49 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 234.6452 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 233.68 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5e94be62-5575-4e72-b7e8-0f8cb4f53d57")
-		)
-		(pin "2"
-			(uuid "90203d27-8acc-4848-b106-faae208d5397")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C111")
+					(reference "C147")
 					(unit 1)
 				)
 			)
@@ -12686,7 +12681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "556ce5a2-1c06-4713-8785-d2deb7b935cc")
-		(property "Reference" "#PWR0187"
+		(property "Reference" "#PWR0186"
 			(at 186.69 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12746,7 +12741,89 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0187")
+					(reference "#PWR0186")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 309.88 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "558b6666-e9cd-401e-b19e-d8cc773ef526")
+		(property "Reference" "C142"
+			(at 313.69 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 313.69 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02badb98-e816-4a59-8106-adf7d7b00bef")
+		)
+		(pin "2"
+			(uuid "38a75870-d78e-46bd-a414-0322b0ea9198")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C142")
 					(unit 1)
 				)
 			)
@@ -12764,7 +12841,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58842b4d-2181-452b-9801-be826ec66b9e")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR0184"
 			(at 208.28 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -12824,7 +12901,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0185")
+					(reference "#PWR0184")
 					(unit 1)
 				)
 			)
@@ -12911,88 +12988,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 208.28 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f670087-3ce0-4512-8bbf-e78d0aae3368")
-		(property "Reference" "C109"
-			(at 212.09 25.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 212.09 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 209.2452 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 208.28 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "014f3c17-3685-4189-bfae-69c6598d2833")
-		)
-		(pin "2"
-			(uuid "7a39829b-19c8-4d1e-b1b6-2f6f81761b60")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "mikrainix-POWER_SYM:GND")
 		(at 46.99 36.83 0)
 		(unit 1)
@@ -13004,7 +12999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6461e1aa-6fd4-4fed-a549-1ffdcaf0c3f3")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR0190"
 			(at 46.99 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13064,7 +13059,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0191")
+					(reference "#PWR0190")
 					(unit 1)
 				)
 			)
@@ -13072,7 +13067,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 246.38 26.67 0)
+		(at 208.28 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13082,8 +13077,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65dbc665-51de-4813-8535-f6b46e5cc66f")
-		(property "Reference" "C112"
-			(at 250.19 25.3999 0)
+		(property "Reference" "C118"
+			(at 212.09 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13094,7 +13089,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 250.19 27.9399 0)
+			(at 212.09 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13105,7 +13100,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 247.3452 30.48 0)
+			(at 209.2452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13116,7 +13111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 26.67 0)
+			(at 208.28 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13127,7 +13122,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 246.38 26.67 0)
+			(at 208.28 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13146,7 +13141,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C112")
+					(reference "C118")
 					(unit 1)
 				)
 			)
@@ -13164,7 +13159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "680cf099-de9d-40c3-b3f7-6384d377a21e")
-		(property "Reference" "#PWR0192"
+		(property "Reference" "#PWR0191"
 			(at 59.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13224,7 +13219,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0192")
+					(reference "#PWR0191")
 					(unit 1)
 				)
 			)
@@ -13242,7 +13237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "683c37d0-bf33-4801-97da-6ef027db08ae")
-		(property "Reference" "#PWR0196"
+		(property "Reference" "#PWR0195"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13302,7 +13297,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0196")
+					(reference "#PWR0195")
 					(unit 1)
 				)
 			)
@@ -13320,7 +13315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "705037b5-c1bf-4ac5-9265-987b1ac52da3")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR0208"
 			(at 59.69 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -13380,7 +13375,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0209")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -13398,7 +13393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "718ef5d2-014f-4263-9500-4a154d0ae739")
-		(property "Reference" "#PWR0195"
+		(property "Reference" "#PWR0194"
 			(at 173.99 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13458,7 +13453,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0195")
+					(reference "#PWR0194")
 					(unit 1)
 				)
 			)
@@ -13476,7 +13471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "743d156b-20a6-411a-85f3-71dbc4c3f1cf")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR0200"
 			(at 284.48 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13537,7 +13532,89 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0201")
+					(reference "#PWR0200")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 309.88 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "746a258e-8a83-421c-be03-31678316fab6")
+		(property "Reference" "C164"
+			(at 313.69 177.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 313.69 180.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0f3f4b5-5ceb-42b1-aea5-70e63b71a3e6")
+		)
+		(pin "2"
+			(uuid "d7b2fe54-dba1-43d1-89a8-3242042e064b")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C164")
 					(unit 1)
 				)
 			)
@@ -13555,7 +13632,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74790cc0-53eb-408a-98d2-f1fe4641b83d")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0203"
 			(at 186.69 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13615,89 +13692,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 284.48 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "76d46a8f-9bdd-44b4-b9c6-46f3468d4e93")
-		(property "Reference" "C144"
-			(at 288.29 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 288.29 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 284.48 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "75351072-e115-4ac1-a7f8-685b18903502")
-		)
-		(pin "2"
-			(uuid "53852c25-c5e0-4784-a979-32cafa3f30a2")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C144")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -13795,7 +13790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78c75b77-99c2-44ce-a083-677a45280422")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0202"
 			(at 21.59 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13855,7 +13850,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0203")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -13873,7 +13868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79861036-8dcf-477a-b528-f786d7233397")
-		(property "Reference" "C122"
+		(property "Reference" "C131"
 			(at 127 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13937,7 +13932,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C122")
+					(reference "C131")
 					(unit 1)
 				)
 			)
@@ -13955,7 +13950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a260163-51f3-40f1-a539-72c90a5b4b70")
-		(property "Reference" "C140"
+		(property "Reference" "C149"
 			(at 165.1 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13977,7 +13972,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 162.2552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13988,7 +13983,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR60J226ME39-01A.pdf"
 			(at 161.29 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14010,6 +14005,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR60J226ME39L"
+			(at 161.29 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3cfcb250-ed20-4af7-a711-2385c5bc471d")
 		)
@@ -14019,7 +14025,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C140")
+					(reference "C149")
 					(unit 1)
 				)
 			)
@@ -14037,7 +14043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7af20345-6993-49b9-b7dc-1349992be31f")
-		(property "Reference" "#PWR0231"
+		(property "Reference" "#PWR0230"
 			(at 284.48 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -14098,7 +14104,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0231")
+					(reference "#PWR0230")
 					(unit 1)
 				)
 			)
@@ -14116,7 +14122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c4d92ec-53ce-43d3-9a91-ff71617aa2ba")
-		(property "Reference" "#PWR0230"
+		(property "Reference" "#PWR0229"
 			(at 259.08 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -14176,7 +14182,89 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0230")
+					(reference "#PWR0229")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 309.88 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f2d0063-65c4-4612-9a76-8fc6e4520eb0")
+		(property "Reference" "C139"
+			(at 313.69 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 313.69 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "897b4867-b27e-4e6f-92aa-0054ea3437e6")
+		)
+		(pin "2"
+			(uuid "35f68f38-bc78-4f68-a2ac-6a1c4f65bc75")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C139")
 					(unit 1)
 				)
 			)
@@ -14194,7 +14282,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f46f724-22d0-4e8e-b6d3-33635ecfd798")
-		(property "Reference" "C124"
+		(property "Reference" "C133"
 			(at 165.1 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14216,7 +14304,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 162.2552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14227,7 +14315,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
 			(at 161.29 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14239,6 +14327,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 161.29 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A226ME51L"
 			(at 161.29 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14258,7 +14357,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C124")
+					(reference "C133")
 					(unit 1)
 				)
 			)
@@ -14266,7 +14365,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 271.78 26.67 0)
+		(at 233.68 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14276,8 +14375,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8573ed5d-d6bc-4fe0-9c7c-594dfdb94d80")
-		(property "Reference" "C114"
-			(at 275.59 25.3999 0)
+		(property "Reference" "C120"
+			(at 237.49 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14288,7 +14387,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 275.59 27.9399 0)
+			(at 237.49 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14299,7 +14398,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 272.7452 30.48 0)
+			(at 234.6452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14310,7 +14409,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 26.67 0)
+			(at 233.68 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14321,7 +14420,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 271.78 26.67 0)
+			(at 233.68 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14340,7 +14439,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C114")
+					(reference "C120")
 					(unit 1)
 				)
 			)
@@ -14358,7 +14457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c9a4c67-4fc8-4b28-9fde-42ad1de80768")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0209"
 			(at 148.59 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -14418,7 +14517,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0210")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -14436,7 +14535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cbfc02e-6c05-4e49-926e-fb470a51ef4b")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR0217"
 			(at 284.48 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -14497,7 +14596,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0218")
+					(reference "#PWR0217")
 					(unit 1)
 				)
 			)
@@ -14505,7 +14604,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 284.48 26.67 0)
+		(at 246.38 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14515,8 +14614,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90184c95-f647-455f-8cfe-b47897bc7f65")
-		(property "Reference" "C115"
-			(at 288.29 25.3999 0)
+		(property "Reference" "C121"
+			(at 250.19 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14527,7 +14626,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 288.29 27.9399 0)
+			(at 250.19 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14538,7 +14637,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 285.4452 30.48 0)
+			(at 247.3452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14549,7 +14648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 26.67 0)
+			(at 246.38 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14560,7 +14659,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 284.48 26.67 0)
+			(at 246.38 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14579,7 +14678,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C115")
+					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -14597,7 +14696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "920bd0c6-18e4-4411-b567-84168b88aea9")
-		(property "Reference" "#PWR0197"
+		(property "Reference" "#PWR0196"
 			(at 284.48 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14657,7 +14756,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0197")
+					(reference "#PWR0196")
 					(unit 1)
 				)
 			)
@@ -14675,7 +14774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99713a6e-8734-4f10-95b0-38536e64a173")
-		(property "Reference" "C141"
+		(property "Reference" "C150"
 			(at 177.8 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14697,7 +14796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 174.9552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14708,7 +14807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR60J226ME39-01A.pdf"
 			(at 173.99 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14730,6 +14829,17 @@
 				)
 			)
 		)
+		(property "MPN" "GRM21BR60J226ME39L"
+			(at 173.99 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "498deccc-5719-463b-b68a-23d28b38a0aa")
 		)
@@ -14739,7 +14849,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C141")
+					(reference "C150")
 					(unit 1)
 				)
 			)
@@ -14757,7 +14867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bac8d53-6c15-4de3-97f7-5b30bab532cb")
-		(property "Reference" "R81"
+		(property "Reference" "R83"
 			(at 138.43 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14821,7 +14931,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "R81")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -14829,7 +14939,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 102.87 0)
+		(at 297.18 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14839,8 +14949,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d55d8d7-9dde-4189-ab50-86785dc1163c")
-		(property "Reference" "C146"
-			(at 313.69 101.5999 0)
+		(property "Reference" "C154"
+			(at 300.99 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14851,7 +14961,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 104.1399 0)
+			(at 300.99 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14862,7 +14972,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 106.68 0)
+			(at 298.1452 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14873,7 +14983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 102.87 0)
+			(at 297.18 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14884,7 +14994,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 102.87 0)
+			(at 297.18 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14903,7 +15013,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C146")
+					(reference "C154")
 					(unit 1)
 				)
 			)
@@ -14921,7 +15031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a18c1810-5367-4f17-93cb-b0b74a8602a1")
-		(property "Reference" "R80"
+		(property "Reference" "R82"
 			(at 138.43 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14985,7 +15095,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "R80")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -15003,7 +15113,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1cb416a-968c-4de0-a0e3-00737d8a43f1")
-		(property "Reference" "C118"
+		(property "Reference" "C127"
 			(at 25.4 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15067,7 +15177,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C118")
+					(reference "C127")
 					(unit 1)
 				)
 			)
@@ -15085,7 +15195,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3278c30-063a-4d0c-9dea-d47003a1e981")
-		(property "Reference" "C123"
+		(property "Reference" "C132"
 			(at 152.4 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15107,7 +15217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 149.5552 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -15118,7 +15228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.fr/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
 			(at 148.59 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15130,6 +15240,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 148.59 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A226ME51L"
 			(at 148.59 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15149,7 +15270,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C123")
+					(reference "C132")
 					(unit 1)
 				)
 			)
@@ -15157,7 +15278,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 128.27 0)
+		(at 284.48 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15167,8 +15288,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a35684af-08cc-481a-8dfd-875c8a9f28e9")
-		(property "Reference" "C148"
-			(at 300.99 126.9999 0)
+		(property "Reference" "C156"
+			(at 288.29 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15179,7 +15300,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 129.5399 0)
+			(at 288.29 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15190,7 +15311,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 132.08 0)
+			(at 285.4452 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15201,7 +15322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 128.27 0)
+			(at 284.48 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15212,7 +15333,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 128.27 0)
+			(at 284.48 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15231,7 +15352,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C148")
+					(reference "C156")
 					(unit 1)
 				)
 			)
@@ -15249,7 +15370,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3b85a9a-d6a8-4fc2-afa9-bae0dc6e123e")
-		(property "Reference" "C119"
+		(property "Reference" "C128"
 			(at 38.1 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15313,7 +15434,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C119")
+					(reference "C128")
 					(unit 1)
 				)
 			)
@@ -15331,7 +15452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aab5d007-0701-4a0c-84e9-72cf5d44fd7a")
-		(property "Reference" "C137"
+		(property "Reference" "C146"
 			(at 63.5 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15353,7 +15474,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 60.6552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -15364,7 +15485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B475KAFNNNE_Spec.pdf"
 			(at 59.69 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15386,6 +15507,17 @@
 				)
 			)
 		)
+		(property "MPN" "CL21B475KAFNNNE"
+			(at 59.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "33c23ba6-b9c2-4380-af3b-787ea567a0bf")
 		)
@@ -15395,7 +15527,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C137")
+					(reference "C146")
 					(unit 1)
 				)
 			)
@@ -15412,7 +15544,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab0575b1-9b7d-4d42-8d2e-41e85291a1a3")
-		(property "Reference" "#FLG019"
+		(property "Reference" "#FLG021"
 			(at 92.71 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -15472,7 +15604,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#FLG019")
+					(reference "#FLG021")
 					(unit 1)
 				)
 			)
@@ -15490,7 +15622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac9eeacf-57a8-4b0a-b34c-91c1a9f9ca5b")
-		(property "Reference" "#PWR0227"
+		(property "Reference" "#PWR0226"
 			(at 284.48 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -15551,7 +15683,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0227")
+					(reference "#PWR0226")
 					(unit 1)
 				)
 			)
@@ -15569,7 +15701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b02b7362-c453-4d48-b297-91fd1b7ffc8c")
-		(property "Reference" "#PWR0214"
+		(property "Reference" "#PWR0213"
 			(at 284.48 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -15629,7 +15761,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0214")
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -15646,7 +15778,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b06481c8-436a-4851-8e69-e60b16730664")
-		(property "Reference" "#FLG018"
+		(property "Reference" "#FLG020"
 			(at 80.01 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -15706,7 +15838,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#FLG018")
+					(reference "#FLG020")
 					(unit 1)
 				)
 			)
@@ -15714,7 +15846,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 204.47 0)
+		(at 309.88 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15723,9 +15855,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b69c74f1-46e9-4ade-afc8-faa3e76b4933")
-		(property "Reference" "C156"
-			(at 300.99 203.1999 0)
+		(uuid "b2a1b9dd-50eb-4bd1-9d50-4042b6029413")
+		(property "Reference" "C155"
+			(at 313.69 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15736,7 +15868,7 @@
 			)
 		)
 		(property "Value" "10µ"
-			(at 300.99 205.7399 0)
+			(at 313.69 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15747,7 +15879,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 298.1452 208.28 0)
+			(at 310.8452 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15758,7 +15890,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 204.47 0)
+			(at 309.88 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15769,7 +15901,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 204.47 0)
+			(at 309.88 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15780,15 +15912,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7555a2e6-7872-450c-b4fc-43e7a867f512")
+			(uuid "dc7c935f-b548-401e-a4ed-bb1cf6a1c95e")
 		)
 		(pin "2"
-			(uuid "408d61e1-b5c2-474d-b2f0-b7f1444453ab")
+			(uuid "b11a3413-5906-40b9-84ef-fbeac6b1a3dd")
 		)
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C156")
+					(reference "C155")
 					(unit 1)
 				)
 			)
@@ -15806,7 +15938,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8be788a-91d1-4125-9f07-999e0a48c880")
-		(property "Reference" "#PWR0200"
+		(property "Reference" "#PWR0199"
 			(at 97.79 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15866,7 +15998,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0200")
+					(reference "#PWR0199")
 					(unit 1)
 				)
 			)
@@ -15874,7 +16006,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 309.88 204.47 0)
+		(at 309.88 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15883,9 +16015,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bd403a71-37a2-47d3-b0ee-6f50276d14b0")
-		(property "Reference" "C157"
-			(at 313.69 203.1999 0)
+		(uuid "c1a483e8-09da-4b37-a6cb-4a5c37f1bd01")
+		(property "Reference" "C126"
+			(at 313.69 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15895,8 +16027,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 313.69 205.7399 0)
+		(property "Value" "10µ"
+			(at 313.69 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15906,8 +16038,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 208.28 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15918,7 +16050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 204.47 0)
+			(at 309.88 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15929,7 +16061,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 204.47 0)
+			(at 309.88 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15940,15 +16072,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c7c5e32-8fb5-4280-b579-a1c31f5d754f")
+			(uuid "db1c342f-7fdf-41ee-8419-da6bbf74f08a")
 		)
 		(pin "2"
-			(uuid "2830b731-957f-4178-8118-2993ad78c805")
+			(uuid "2a6e797a-4211-4b8a-9676-7925edd01b52")
 		)
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C157")
+					(reference "C126")
 					(unit 1)
 				)
 			)
@@ -15956,7 +16088,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 229.87 0)
+		(at 309.88 229.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15965,9 +16097,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c2bbdcee-e545-4fc1-9bdb-70583b2f1df2")
-		(property "Reference" "C159"
-			(at 300.99 228.5999 0)
+		(uuid "c1fdaf45-0ae5-4c30-967d-cd55033b3396")
+		(property "Reference" "C169"
+			(at 313.69 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15977,8 +16109,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 300.99 231.1399 0)
+		(property "Value" "10µ"
+			(at 313.69 231.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15988,8 +16120,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 233.68 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16000,7 +16132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 229.87 0)
+			(at 309.88 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16011,7 +16143,89 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 229.87 0)
+			(at 309.88 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55323f74-2b27-42cf-b321-75c7bef4b914")
+		)
+		(pin "2"
+			(uuid "d63e24f7-851c-4fd8-8cca-bdc65a09076f")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C169")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 284.48 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2bbdcee-e545-4fc1-9bdb-70583b2f1df2")
+		(property "Reference" "C167"
+			(at 288.29 228.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 288.29 231.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 285.4452 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 284.48 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16030,7 +16244,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C159")
+					(reference "C167")
 					(unit 1)
 				)
 			)
@@ -16048,7 +16262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c30e8c97-18cb-4828-81a0-0745eeb9298a")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR0189"
 			(at 34.29 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -16108,7 +16322,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0190")
+					(reference "#PWR0189")
 					(unit 1)
 				)
 			)
@@ -16126,7 +16340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c57e74c1-7f8f-489f-a8b6-92b3d509b617")
-		(property "Reference" "#PWR0222"
+		(property "Reference" "#PWR0221"
 			(at 284.48 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -16187,7 +16401,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0222")
+					(reference "#PWR0221")
 					(unit 1)
 				)
 			)
@@ -16205,7 +16419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6a8c4e6-28a6-4f9c-bc42-e2d0ea19b074")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0210"
 			(at 161.29 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16265,7 +16479,89 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0211")
+					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 309.88 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb5b2dd4-1cad-4e4f-a159-e26a580835be")
+		(property "Reference" "C158"
+			(at 313.69 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 313.69 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c58a8ff8-c5df-49e8-bd2b-919c9d1cace9")
+		)
+		(pin "2"
+			(uuid "a68debe7-9f57-48d2-8508-3f46cd1cfe9b")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C158")
 					(unit 1)
 				)
 			)
@@ -16364,7 +16660,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 52.07 0)
+		(at 284.48 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16374,8 +16670,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd72a495-2a62-43d7-8a54-6cef195fbae7")
-		(property "Reference" "C129"
-			(at 300.99 50.7999 0)
+		(property "Reference" "C137"
+			(at 288.29 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16386,7 +16682,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 53.3399 0)
+			(at 288.29 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16397,7 +16693,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 55.88 0)
+			(at 285.4452 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16408,7 +16704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 52.07 0)
+			(at 284.48 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16419,7 +16715,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 52.07 0)
+			(at 284.48 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16438,7 +16734,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C129")
+					(reference "C137")
 					(unit 1)
 				)
 			)
@@ -16456,7 +16752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf11419d-44e7-46ed-b32e-517af49b6944")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR0207"
 			(at 46.99 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16516,7 +16812,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0208")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -16524,7 +16820,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 26.67 0)
+		(at 259.08 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16534,8 +16830,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d05037d6-3629-4ee6-a079-d5a06a3e760f")
-		(property "Reference" "C116"
-			(at 300.99 25.3999 0)
+		(property "Reference" "C122"
+			(at 262.89 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16546,7 +16842,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 27.9399 0)
+			(at 262.89 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16557,7 +16853,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 30.48 0)
+			(at 260.0452 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16568,7 +16864,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 26.67 0)
+			(at 259.08 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16579,7 +16875,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 26.67 0)
+			(at 259.08 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16598,7 +16894,89 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C116")
+					(reference "C122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 309.88 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1e19530-1283-4ee8-883a-586cc4d321ce")
+		(property "Reference" "C161"
+			(at 313.69 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µ"
+			(at 313.69 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310.8452 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 309.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f8a9d28-3233-4367-b5bf-61f4e9da1585")
+		)
+		(pin "2"
+			(uuid "ebbec965-0070-4bd7-a26f-4b51ffb716af")
+		)
+		(instances
+			(project "mikrainix"
+				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
+					(reference "C161")
 					(unit 1)
 				)
 			)
@@ -16615,7 +16993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6a4f838-3e01-4f6c-9276-293fceaf8631")
-		(property "Reference" "C143"
+		(property "Reference" "C152"
 			(at 76.2 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16679,7 +17057,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C143")
+					(reference "C152")
 					(unit 1)
 				)
 			)
@@ -16697,7 +17075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d83f308e-3cc6-48ac-8e8d-7c95b8507cdc")
-		(property "Reference" "#PWR0224"
+		(property "Reference" "#PWR0223"
 			(at 284.48 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -16758,7 +17136,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0224")
+					(reference "#PWR0223")
 					(unit 1)
 				)
 			)
@@ -16766,7 +17144,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 179.07 0)
+		(at 284.48 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16776,8 +17154,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8944c36-15ba-418a-8c3a-2de2302de1c3")
-		(property "Reference" "C154"
-			(at 300.99 177.7999 0)
+		(property "Reference" "C162"
+			(at 288.29 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16788,7 +17166,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 180.3399 0)
+			(at 288.29 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16799,7 +17177,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 182.88 0)
+			(at 285.4452 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16810,7 +17188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 179.07 0)
+			(at 284.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16821,7 +17199,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 179.07 0)
+			(at 284.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16840,7 +17218,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C154")
+					(reference "C162")
 					(unit 1)
 				)
 			)
@@ -16848,7 +17226,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 297.18 153.67 0)
+		(at 284.48 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16858,8 +17236,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc5d11be-37b6-4fd4-8b74-a3c9b20f021e")
-		(property "Reference" "C151"
-			(at 300.99 152.3999 0)
+		(property "Reference" "C159"
+			(at 288.29 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16870,7 +17248,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 300.99 154.9399 0)
+			(at 288.29 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16881,7 +17259,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 298.1452 157.48 0)
+			(at 285.4452 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16892,7 +17270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 153.67 0)
+			(at 284.48 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16903,7 +17281,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 297.18 153.67 0)
+			(at 284.48 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16922,7 +17300,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C151")
+					(reference "C159")
 					(unit 1)
 				)
 			)
@@ -16940,7 +17318,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ddc7ae4f-c137-46da-a99a-bc56524a03be")
-		(property "Reference" "#PWR0223"
+		(property "Reference" "#PWR0222"
 			(at 284.48 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -17000,7 +17378,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0223")
+					(reference "#PWR0222")
 					(unit 1)
 				)
 			)
@@ -17008,89 +17386,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 284.48 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e23242f0-b25a-40fd-9825-d11394a4c1a2")
-		(property "Reference" "C128"
-			(at 288.29 50.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 288.29 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 284.48 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "46c82575-98e3-4794-b629-40dfe63e6136")
-		)
-		(pin "2"
-			(uuid "6d8cdbda-bc19-4482-9989-8e6c83be7ff6")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C128")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 309.88 52.07 0)
+		(at 297.18 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17100,8 +17396,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e41593e9-220b-49d1-89c1-18f81109d5ea")
-		(property "Reference" "C130"
-			(at 313.69 50.7999 0)
+		(property "Reference" "C138"
+			(at 300.99 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17112,7 +17408,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 53.3399 0)
+			(at 300.99 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17123,7 +17419,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 55.88 0)
+			(at 298.1452 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17134,7 +17430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 52.07 0)
+			(at 297.18 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17145,7 +17441,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 52.07 0)
+			(at 297.18 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17164,7 +17460,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C130")
+					(reference "C138")
 					(unit 1)
 				)
 			)
@@ -17294,7 +17590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7215250-a380-4dd1-8aae-e3cfda6c01cb")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR0197"
 			(at 72.39 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -17354,7 +17650,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0198")
+					(reference "#PWR0197")
 					(unit 1)
 				)
 			)
@@ -17372,7 +17668,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e78b82f4-6571-486f-baef-3437fccf7b60")
-		(property "Reference" "#PWR0219"
+		(property "Reference" "#PWR0218"
 			(at 284.48 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17432,7 +17728,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0219")
+					(reference "#PWR0218")
 					(unit 1)
 				)
 			)
@@ -17450,7 +17746,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e909bf37-ffcf-419d-bd3f-51a3ebeefaec")
-		(property "Reference" "#PWR0186"
+		(property "Reference" "#PWR0185"
 			(at 21.59 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -17510,7 +17806,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0186")
+					(reference "#PWR0185")
 					(unit 1)
 				)
 			)
@@ -17528,7 +17824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea4b4ccd-fe7c-4b2c-91d3-70974323b8a7")
-		(property "Reference" "#PWR0217"
+		(property "Reference" "#PWR0216"
 			(at 97.79 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -17588,7 +17884,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0217")
+					(reference "#PWR0216")
 					(unit 1)
 				)
 			)
@@ -17596,89 +17892,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 284.48 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f0d56da3-7cc5-4d70-930a-de8c044b5ba1")
-		(property "Reference" "C131"
-			(at 288.29 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 288.29 78.7399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 284.48 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5f04bbc3-219b-481a-9b37-955d2b4b8443")
-		)
-		(pin "2"
-			(uuid "cff7b6ad-ba67-4e72-bd2e-281ecce9b640")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 309.88 128.27 0)
+		(at 297.18 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17688,8 +17902,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7c88c67-6dc3-4bc8-8248-bfc01bd2bdc9")
-		(property "Reference" "C149"
-			(at 313.69 126.9999 0)
+		(property "Reference" "C157"
+			(at 300.99 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17700,7 +17914,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 313.69 129.5399 0)
+			(at 300.99 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17711,7 +17925,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 310.8452 132.08 0)
+			(at 298.1452 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17722,7 +17936,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 128.27 0)
+			(at 297.18 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17733,7 +17947,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 309.88 128.27 0)
+			(at 297.18 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17752,7 +17966,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C149")
+					(reference "C157")
 					(unit 1)
 				)
 			)
@@ -17770,7 +17984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa800939-fd8c-4f8c-8a8f-1fe943704699")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0201"
 			(at 284.48 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -17830,7 +18044,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0202")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -17848,7 +18062,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb927985-6785-4ddd-93f6-0aafb6d52f26")
-		(property "Reference" "#PWR0226"
+		(property "Reference" "#PWR0225"
 			(at 284.48 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -17908,89 +18122,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0226")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 284.48 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fd9f3ec1-285f-4932-a9ab-b501388eaecf")
-		(property "Reference" "C150"
-			(at 288.29 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10µ"
-			(at 288.29 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 285.4452 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 284.48 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2945c97c-6d21-4b23-8807-72e79f16e7e3")
-		)
-		(pin "2"
-			(uuid "3ce37280-7c57-42e7-a531-f3162ed1d5be")
-		)
-		(instances
-			(project "mikrainix"
-				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "C150")
+					(reference "#PWR0225")
 					(unit 1)
 				)
 			)
@@ -18008,7 +18140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fef1a27e-b6e4-47e4-a32b-ac7b33711019")
-		(property "Reference" "#PWR0188"
+		(property "Reference" "#PWR0187"
 			(at 208.28 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -18069,7 +18201,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/aa93e795-3aeb-4efd-8596-72694791a637"
-					(reference "#PWR0188")
+					(reference "#PWR0187")
 					(unit 1)
 				)
 			)

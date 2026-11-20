@@ -146,21 +146,21 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
+        "min_clearance": 0.1,
+        "min_connection": 0.1,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_to_hole": 0.3,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
-        "min_via_annular_width": 0.1,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.15,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -512,7 +512,7 @@
   "net_settings": {
     "classes": [
       {
-        "bus_width": 12,
+        "bus_width": 24,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
@@ -528,62 +528,123 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 6
+        "wire_width": 4
       },
       {
+        "bus_width": 24,
         "clearance": 0.2,
+        "line_style": 0,
         "name": "Net.0A15",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "AP.0A15",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 12
+      },
+      {
+        "bus_width": 24,
+        "clearance": 0.2,
+        "line_style": 0,
+        "name": "Net.0A35",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "AP.0A35",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 16
+      },
+      {
+        "bus_width": 24,
+        "clearance": 0.2,
+        "line_style": 0,
+        "name": "Net.1A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.35,
+        "tuning_profile": "AP.1A",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 20
+      },
+      {
+        "bus_width": 24,
+        "clearance": 0.2,
+        "line_style": 0,
+        "name": "Net.3A",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
-        "tuning_profile": "",
+        "track_width": 1.4,
+        "tuning_profile": "AP.3A",
         "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_drill": 0.3,
+        "wire_width": 24
       },
       {
+        "bus_width": 24,
         "clearance": 0.2,
-        "name": "Net.0A35",
+        "line_style": 0,
+        "name": "Net.COMM",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
-        "tuning_profile": "",
+        "track_width": 0.1684,
+        "tuning_profile": "AP.COMM",
         "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_drill": 0.3,
+        "wire_width": 8
       },
       {
+        "bus_width": 24,
         "clearance": 0.2,
-        "name": "Net.1A",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
-        "tuning_profile": "AP.1A",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.2,
-        "name": "Net.3A",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.5,
-        "tuning_profile": "AP.3A",
-        "via_diameter": 0.8,
-        "via_drill": 0.4
-      },
-      {
-        "clearance": 0.2,
+        "line_style": 0,
         "name": "Net.GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_drill": 0.3,
+        "wire_width": 4
+      },
+      {
+        "bus_width": 24,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.13,
+        "line_style": 0,
+        "name": "Net.MIPI",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.13,
+        "tuning_profile": "AP.MIPI",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 8
+      },
+      {
+        "bus_width": 24,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.1646,
+        "line_style": 0,
+        "name": "Net.USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1646,
+        "tuning_profile": "AP.USB",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 8
       }
     ],
     "meta": {
@@ -594,43 +655,135 @@
     "netclass_patterns": [
       {
         "netclass": "Net.3A",
-        "pattern": "5V*3A"
+        "pattern": "*V*3A"
       },
       {
         "netclass": "Net.3A",
-        "pattern": "3V*3A"
+        "pattern": "*VBUS"
       },
       {
         "netclass": "Net.3A",
-        "pattern": "2V5*3A"
+        "pattern": "VPSNK"
       },
       {
         "netclass": "Net.3A",
-        "pattern": "1V1*3A"
+        "pattern": "VCCAUX"
       },
       {
         "netclass": "Net.3A",
-        "pattern": "0V9*3A"
+        "pattern": "*TP1*"
       },
       {
         "netclass": "Net.1A",
-        "pattern": "1V35*1A"
+        "pattern": "*V*1A"
       },
       {
         "netclass": "Net.1A",
-        "pattern": "0V9*1A"
+        "pattern": "*TP2*"
+      },
+      {
+        "netclass": "Net.1A",
+        "pattern": "*TP3*"
       },
       {
         "netclass": "Net.0A35",
-        "pattern": "3V3*0A35"
+        "pattern": "*V*0A35"
+      },
+      {
+        "netclass": "Net.0A35",
+        "pattern": "*LOUT1"
+      },
+      {
+        "netclass": "Net.0A35",
+        "pattern": "*RTC_AVDD3V3)"
       },
       {
         "netclass": "Net.0A15",
-        "pattern": "1V8*0A15"
+        "pattern": "*V*0A15"
+      },
+      {
+        "netclass": "Net.0A15",
+        "pattern": "*LOUT2"
+      },
+      {
+        "netclass": "Net.0A15",
+        "pattern": "*/VDDA"
+      },
+      {
+        "netclass": "Net.0A15",
+        "pattern": "*SARADC_USB_AVDD1V8)"
+      },
+      {
+        "netclass": "Net.0A15",
+        "pattern": "*GPIO7_VCC1V8)"
       },
       {
         "netclass": "Net.GND",
         "pattern": "GND"
+      },
+      {
+        "netclass": "Net.USB",
+        "pattern": "*D+"
+      },
+      {
+        "netclass": "Net.USB",
+        "pattern": "*D-"
+      },
+      {
+        "netclass": "Net.USB",
+        "pattern": "*/D1?"
+      },
+      {
+        "netclass": "Net.MIPI",
+        "pattern": "*/CAM_*+"
+      },
+      {
+        "netclass": "Net.MIPI",
+        "pattern": "*/CAM_*-"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*MISO"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*MOSI"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*SCK*"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*CS?"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*/SDIO_*"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "/U_MPU-USB-Wifi-Ethernet/TMS"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*/SDMMC0_D?"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*/SDMMC0_C*"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "Net-(J5-CLK)"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "*/CAM_XCLK"
+      },
+      {
+        "netclass": "Net.COMM",
+        "pattern": "Net-(J4-Pin_2)"
       }
     ]
   },
@@ -639,7 +792,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../hwdesign/",
+      "plot": "../hwdesign/gerber",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -848,7 +1001,7 @@
         "uuid": "19082ed6-8f17-4d62-ab42-418ea03b55ea"
       }
     ],
-    "used_designators": "#FLG1-27,#PWR1-279,BFLASH1,C1-213,CR1-6,D1-23,FB1-5,J1-9,L1-9,Q1-11,R1-117,SW1-9,TP1,TP\\-2P1-10,U1-19,Y1-5",
+    "used_designators": "#FLG1-27,#PWR1-279,BFLASH1,C1-213,CR1-6,D1-27,FB1-5,J1-10,L1-9,Q1-11,R1-117,SW1-9,TP1-5,TP\\-2P1-10,U1-19,Y1-5",
     "variants": []
   },
   "sheets": [
@@ -904,15 +1057,15 @@
             "diff_pair_gap": 0,
             "signal_layer": "F.Cu",
             "top_reference_layer": "UNDEFINED",
-            "width": 1500000
+            "width": 1400000
           },
           {
-            "bottom_reference_layer": "In4.Cu",
+            "bottom_reference_layer": "UNDEFINED",
             "delay": 0,
             "diff_pair_gap": 0,
-            "signal_layer": "In3.Cu",
-            "top_reference_layer": "UNDEFINED",
-            "width": 3600000
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "width": 4200000
           },
           {
             "bottom_reference_layer": "UNDEFINED",
@@ -920,7 +1073,7 @@
             "diff_pair_gap": 0,
             "signal_layer": "B.Cu",
             "top_reference_layer": "In4.Cu",
-            "width": 1500000
+            "width": 1400000
           }
         ],
         "profile_name": "AP.3A",
@@ -938,15 +1091,15 @@
             "diff_pair_gap": 0,
             "signal_layer": "F.Cu",
             "top_reference_layer": "UNDEFINED",
-            "width": 400000
+            "width": 350000
           },
           {
-            "bottom_reference_layer": "In4.Cu",
+            "bottom_reference_layer": "UNDEFINED",
             "delay": 0,
             "diff_pair_gap": 0,
-            "signal_layer": "In3.Cu",
-            "top_reference_layer": "UNDEFINED",
-            "width": 800000
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "width": 1000000
           },
           {
             "bottom_reference_layer": "UNDEFINED",
@@ -954,11 +1107,165 @@
             "diff_pair_gap": 0,
             "signal_layer": "B.Cu",
             "top_reference_layer": "In4.Cu",
-            "width": 400000
+            "width": 350000
           }
         ],
         "profile_name": "AP.1A",
         "target_impedance": 0.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 100000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "width": 250000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 100000
+          }
+        ],
+        "profile_name": "AP.0A35",
+        "target_impedance": 0.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 100000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "width": 100000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 100000
+          }
+        ],
+        "profile_name": "AP.0A15",
+        "target_impedance": 0.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 0,
+            "diff_pair_gap": 200000,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 164600
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 200000,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 164600
+          }
+        ],
+        "profile_name": "AP.USB",
+        "target_impedance": 90.0,
+        "type": 1,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 0,
+            "diff_pair_gap": 200000,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 130000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 200000,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 130000
+          }
+        ],
+        "profile_name": "AP.MIPI",
+        "target_impedance": 100.0,
+        "type": 1,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 168400
+          },
+          {
+            "bottom_reference_layer": "In4.Cu",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "In3.Cu",
+            "top_reference_layer": "In1.Cu",
+            "width": 164600
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 0,
+            "diff_pair_gap": 0,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 168400
+          }
+        ],
+        "profile_name": "AP.COMM",
+        "target_impedance": 50.0,
         "type": 0,
         "via_overrides": [],
         "via_prop_delay": 0

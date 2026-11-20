@@ -27,7 +27,29 @@ The design also includes:
 
 ## Project Status
 
-**In progress** — schematic and PCB design phase.
+**In progress** — PCB routing is underway. The views below show the current design, not a manufactured board.
+
+● Circuit schematic design — complete\
+┃\
+● PCB component placement — complete\
+┃\
+● **PCB routing — in progress**\
+┃\
+○ Electrical and PCB design-rule checks — planned\
+┃\
+○ Prototype fabrication and assembly — planned\
+┃\
+○ Hardware testing and validation — planned
+
+## PCB Design Preview
+
+Current PCB layout during routing, with connections still to be completed:
+
+![PCB layout in progress](res/1.png)
+
+Annotated 3D view showing the USB-C connector, STM32 MCU, RV1106G3 MPU, ECP5 FPGA, and ESP32 module:
+
+![Annotated 3D preview of the PCB design](res/2.png)
 
 ## Author
 

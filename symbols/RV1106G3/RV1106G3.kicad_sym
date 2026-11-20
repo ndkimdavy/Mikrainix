@@ -86,7 +86,7 @@
 			(unit_name "POWER")
 			(rectangle
 				(start -38.1 -7.62)
-				(end 38.1 -58.42)
+				(end 38.1 -60.96)
 				(stroke
 					(width 0)
 					(type solid)
@@ -97,7 +97,7 @@
 				)
 			)
 			(pin power_in line
-				(at -43.18 -53.34 0)
+				(at -43.18 -55.88 0)
 				(length 5.08)
 				(name "MIPI_AVDD1V8/GPIO7_VCC1V8"
 					(effects
@@ -223,7 +223,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -63.5 90)
+				(at 2.54 -66.04 90)
 				(length 5.08)
 				(name "CODEC_AVSS"
 					(effects
@@ -403,7 +403,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -63.5 90)
+				(at 0 -66.04 90)
 				(length 5.08)
 				(name "TVSS"
 					(effects
@@ -655,7 +655,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -63.5 90)
+				(at -2.54 -66.04 90)
 				(length 5.08)
 				(name "VSS"
 					(effects

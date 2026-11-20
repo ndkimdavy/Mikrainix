@@ -1400,7 +1400,7 @@
 				(unit_name "POWER")
 				(rectangle
 					(start -38.1 -7.62)
-					(end 38.1 -58.42)
+					(end 38.1 -60.96)
 					(stroke
 						(width 0)
 						(type solid)
@@ -1411,7 +1411,7 @@
 					)
 				)
 				(pin power_in line
-					(at -43.18 -53.34 0)
+					(at -43.18 -55.88 0)
 					(length 5.08)
 					(name "MIPI_AVDD1V8/GPIO7_VCC1V8"
 						(effects
@@ -1537,7 +1537,7 @@
 					)
 				)
 				(pin power_in line
-					(at 2.54 -63.5 90)
+					(at 2.54 -66.04 90)
 					(length 5.08)
 					(name "CODEC_AVSS"
 						(effects
@@ -1717,7 +1717,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -63.5 90)
+					(at 0 -66.04 90)
 					(length 5.08)
 					(name "TVSS"
 						(effects
@@ -1969,7 +1969,7 @@
 					)
 				)
 				(pin power_in line
-					(at -2.54 -63.5 90)
+					(at -2.54 -66.04 90)
 					(length 5.08)
 					(name "VSS"
 						(effects
@@ -5211,7 +5211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "051c1f04-60ca-4806-8b5a-04acf9aaae72")
-		(property "Reference" "R78"
+		(property "Reference" "R80"
 			(at 92.71 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5273,7 +5273,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "R78")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -5410,7 +5410,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d07ea0d-e229-43cf-957c-73347244a8c7")
-		(property "Reference" "#PWR0179"
+		(property "Reference" "#PWR0178"
 			(at 118.11 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5470,7 +5470,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0179")
+					(reference "#PWR0178")
 					(unit 1)
 				)
 			)
@@ -5488,7 +5488,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "307cd9b1-d669-407d-8eec-9eeaacb9c5cb")
-		(property "Reference" "#PWR0183"
+		(property "Reference" "#PWR0182"
 			(at 130.81 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -5548,7 +5548,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0183")
+					(reference "#PWR0182")
 					(unit 1)
 				)
 			)
@@ -5566,7 +5566,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "404e5cd4-4d7c-4355-811e-48460f3b30ef")
-		(property "Reference" "#PWR0180"
+		(property "Reference" "#PWR0179"
 			(at 118.11 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5626,7 +5626,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0180")
+					(reference "#PWR0179")
 					(unit 1)
 				)
 			)
@@ -5644,7 +5644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "477d42f6-dc05-4453-a074-86a906a845a2")
-		(property "Reference" "#PWR0178"
+		(property "Reference" "#PWR0177"
 			(at 21.59 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5704,7 +5704,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0178")
+					(reference "#PWR0177")
 					(unit 1)
 				)
 			)
@@ -5721,7 +5721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c41add0-59b3-46b0-aebe-bc799010590f")
-		(property "Reference" "C107"
+		(property "Reference" "C116"
 			(at 25.4 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5785,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "C107")
+					(reference "C116")
 					(unit 1)
 				)
 			)
@@ -5802,7 +5802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50682cea-f8c0-423e-8458-36ecc4a83750")
-		(property "Reference" "C108"
+		(property "Reference" "C117"
 			(at 109.22 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5866,7 +5866,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "C108")
+					(reference "C117")
 					(unit 1)
 				)
 			)
@@ -6452,7 +6452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "670721a4-d39b-4afe-a762-399dce6b693d")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR0183"
 			(at 111.76 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -6512,7 +6512,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0184")
+					(reference "#PWR0183")
 					(unit 1)
 				)
 			)
@@ -6623,7 +6623,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8023579a-a676-4494-be10-5c5baf613ed5")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR0176"
 			(at 21.59 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6683,7 +6683,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0177")
+					(reference "#PWR0176")
 					(unit 1)
 				)
 			)
@@ -6701,7 +6701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1783cef-d5f3-4608-bf7e-d3122dfd6d75")
-		(property "Reference" "#PWR0181"
+		(property "Reference" "#PWR0180"
 			(at 143.51 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6761,7 +6761,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0181")
+					(reference "#PWR0180")
 					(unit 1)
 				)
 			)
@@ -6779,7 +6779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd120f26-f54f-464b-a5ba-1d0a125986ff")
-		(property "Reference" "R77"
+		(property "Reference" "R79"
 			(at 133.35 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6843,7 +6843,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "R77")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -6861,7 +6861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c43b0534-d4de-465a-b384-1964d4ca1a06")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR0181"
 			(at 195.58 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6921,7 +6921,7 @@
 		(instances
 			(project "mikrainix"
 				(path "/19082ed6-8f17-4d62-ab42-418ea03b55ea/631bf9b2-77f0-4ab3-a093-ba109d4e2413"
-					(reference "#PWR0182")
+					(reference "#PWR0181")
 					(unit 1)
 				)
 			)
@@ -6960,7 +6960,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMB"
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
 			(at 118.11 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6971,7 +6971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/smlvt3v3.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVSXS1UR_SER.pdf"
 			(at 118.11 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6993,7 +6993,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMLVT3V3"
+		(property "MPN" "PTVS3V3S1UR,115"
 			(at 118.11 115.57 90)
 			(hide yes)
 			(show_name no)
